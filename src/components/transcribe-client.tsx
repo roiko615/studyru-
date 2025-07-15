@@ -1,6 +1,6 @@
 "use client"
 import { useState, useRef } from "react"
-import { transcribeAudioToText } from "@/lib/genkit/flows/transcribe-audio-to-text"
+import { transcribeAudioToText } from "@/ai/flows/transcribe-audio-to-text"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"

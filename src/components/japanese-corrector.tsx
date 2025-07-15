@@ -1,6 +1,6 @@
 "use client"
 import { useState } from "react"
-import { correctJapaneseText } from "@/lib/genkit/flows/correct-japanese-text"
+import { correctJapaneseText } from "@/ai/flows/correct-japanese-text"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Textarea } from "@/components/ui/textarea"

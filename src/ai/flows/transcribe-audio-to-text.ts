@@ -7,7 +7,7 @@
  * - TranscribeAudioToTextOutput - The return type for the transcribeAudioToText function.
  */
 
-import {ai} from '@/lib/genkit/genkit';
+import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const TranscribeAudioToTextInputSchema = z.object({

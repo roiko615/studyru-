@@ -1,6 +1,6 @@
 "use client"
 import { useState, useRef, useEffect } from "react"
-import { answerQuestions } from "@/lib/genkit/flows/answer-questions"
+import { answerQuestions } from "@/ai/flows/answer-questions"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
