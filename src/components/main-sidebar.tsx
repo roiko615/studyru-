@@ -20,9 +20,10 @@ const navItems = [
   { href: "/whiteboard", icon: Edit, labelKey: "whiteboard" },
   { href: "/pomodoro", icon: Clock, labelKey: "pomodoro" },
   { href: "/friends", icon: Users, labelKey: "friends"},
-  { href: "/corrector", icon: PenSquare, labelKey: "corrector" },
-  { href: "/q-and-a", icon: MessageSquareQuote, labelKey: "qa" },
-  { href: "/transcribe", icon: Mic2, labelKey: "transcribe" },
+  // AI機能はビルドエラーのため一時的に無効化
+  // { href: "/corrector", icon: PenSquare, labelKey: "corrector" },
+  // { href: "/q-and-a", icon: MessageSquareQuote, labelKey: "qa" },
+  // { href: "/transcribe", icon: Mic2, labelKey: "transcribe" },
   { href: "/profile", icon: User, labelKey: "profile" },
   { href: "/settings", icon: Settings, labelKey: "settings" },
 ]
