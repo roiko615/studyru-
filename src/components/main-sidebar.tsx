@@ -8,7 +8,7 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
 } from "@/components/ui/sidebar"
-import { BrainCircuit, Home, CalendarDays, NotebookText, Edit, Clock, PenSquare, MessageSquareQuote, Mic2, User, Settings, Users } from "lucide-react"
+import { BrainCircuit, Home, CalendarDays, NotebookText, Edit, Clock, User, Settings, Users } from "lucide-react"
 import { usePathname } from "next/navigation"
 import Link from "next/link"
 import { useLanguage } from "@/hooks/use-language"
@@ -20,10 +20,6 @@ const navItems = [
   { href: "/whiteboard", icon: Edit, labelKey: "whiteboard" },
   { href: "/pomodoro", icon: Clock, labelKey: "pomodoro" },
   { href: "/friends", icon: Users, labelKey: "friends"},
-  // AI機能はビルドエラーのため一時的に無効化
-  // { href: "/corrector", icon: PenSquare, labelKey: "corrector" },
-  // { href: "/q-and-a", icon: MessageSquareQuote, labelKey: "qa" },
-  // { href: "/transcribe", icon: Mic2, labelKey: "transcribe" },
   { href: "/profile", icon: User, labelKey: "profile" },
   { href: "/settings", icon: Settings, labelKey: "settings" },
 ]
